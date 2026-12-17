@@ -70,9 +70,3 @@ Review the sample labels, input formats, thresholds, and genomic coordinate assu
 The repository does not include the underlying expression data, genomic annotation, precomputed overlap files, or all upstream analysis steps. Record the genome build, annotation release, input provenance, software versions, and any changes to paths or thresholds used for each analysis.
 
 The PDF annexes provide supporting analysis documentation, but the scripts still require their source data and upstream workflow objects.
-
-## Citation and license
-
-No associated publication or citation is identified in the repository files. Add the relevant citation if these scripts support a publication or dataset.
-
-The repository does not include a `LICENSE` file, so reuse and redistribution terms are unspecified. Add a license that reflects the authors’ intent before inviting reuse.
